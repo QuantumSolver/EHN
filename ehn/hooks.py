@@ -29,7 +29,7 @@ app_license = "agpl-3.0"
 # app_include_js = "/assets/ehn/js/ehn.js"
 
 # include js, css files in header of web template
-# web_include_css = "/assets/ehn/css/ehn.css"
+web_include_css = "/assets/ehn/css/ehn_login.css"
 # web_include_js = "/assets/ehn/js/ehn.js"
 
 # include custom scss in every website theme (without file extension ".scss")
